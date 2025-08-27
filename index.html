@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Dhruv — FPS Prototype</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+  <!-- Three.js from CDN -->
+  <script src="https://unpkg.com/three@0.155.0/build/three.min.js"></script>
+</head>
+<body>
+  <div id="overlay" class="overlay">
+    <div class="box">
+      <h1>Dhruv</h1>
+      <p>3D FPS Prototype — click to start (pointer lock)</p>
+      <button id="startBtn">Click to Play</button>
+      <p class="hint">WASD move · Mouse look · LMB shoot · R reload</p>
+    </div>
+  </div>
+
+  <div id="hud">
+    <div id="hp">HP: 100</div>
+    <div id="ammo">Ammo: 12/12</div>
+    <div id="score">Score: 0</div>
+  </div>
+
+  <div id="crosshair"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
